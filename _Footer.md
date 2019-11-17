@@ -1,1 +1,0 @@
-[Wiki License](https://github.com/alejandro5042/openstory/blob/master/LICENSE.txt)
