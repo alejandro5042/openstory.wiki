@@ -1,1 +1,1 @@
-[License](https://github.com/alejandro5042/openstory/blob/master/LICENSE.txt)
+[Content License](https://github.com/alejandro5042/openstory/blob/master/LICENSE.txt)
