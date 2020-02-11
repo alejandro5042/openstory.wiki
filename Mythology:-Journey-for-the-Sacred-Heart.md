@@ -10,4 +10,4 @@ Defeated, the seeker laid down to die when suddenly a mysterious voice carried b
 
 So, the seeker forsook his love and took back his Heart to which he had given her, and at last he found the Sacred Heart.
 
-His love waited for him, but he never returned. Her name is Earth and she continues to groan in anguish to this day. His name is Light and he watches her day and night, content from the Sky.
+His love waited for him, but he never returned. Her name is Earth and she continues to groan in anguish to this day. His name is Light and he watches her day and night, content from the sky.
