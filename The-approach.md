@@ -48,6 +48,10 @@ Then I remember what we’re doing… NO FUCKING WAY!! I WILL NOT LET CRUMBS BE 
 
 “Is there anything else we were born to do??” Kinek yells with the biggest smile.
 
-“FOR CRUMBS!!!” I say, and we launch into the air over the fortress wall. Toward what is certain death.
+“FOR CRUMBS!!!” I say as we launch into the air over the fortress wall. Toward what is certain death.
 
 But for now, WE ARE ALIVE.
+
+---
+
+Both of them are far too naive to think what worse darkness lie ahead. And neither of them are truly in control of their own energy, let alone their emotions. But courageously they go to save their friend.
