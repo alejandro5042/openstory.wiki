@@ -46,7 +46,7 @@ I can feel the pressure building up within me! The cars next to me begin to trem
 
 Then I remember what we’re doing… NO FUCKING WAY!! I WILL NOT LET CRUMBS BE TURNED!! SHE IS MY FRIEND!!! Rage overtakes me, then calm a split second later, then rage then calm then more rage and I RELEASE…. I take a step and it’s as if I took 20, and I now too join Kinek, side-by-side, our bodies flaring as we are dashing down the overpass.
 
-“Is there anything else we were born to do??” Kinek yells.
+“Is there anything else we were born to do??” Kinek yells with the biggest smile.
 
 “FOR CRUMBS!!!” I say, and we launch into the air over the fortress wall. Toward what is certain death.
 
