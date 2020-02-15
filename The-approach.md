@@ -6,9 +6,7 @@ But this is it! We’re determined. Our bodies are taking us there, as if by ins
 
 “So I want to say yes, but actually… no, not at all, this is… this is it for us.”
 
-Kinek stops and looks back for a second. His eyes search mine for answers. My eyes search his for…
-
-Overhead, a Righteous Angel bomber screeches past us… a bright light… “Zuuuuuueeeeerrrrrpppp booom!!” Another street reduced to atoms.
+Kinek stops and looks back for a second. Our eyes meet. Overhead, a Righteous Angel bomber screeches past us… a bright light… “Zuuuuuueeeeerrrrrpppp booom!!” Another street reduced to atoms.
 
 The shockwave hits us and Kinek’s hair pulls fiercely from the blast.
 
