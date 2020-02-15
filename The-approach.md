@@ -10,7 +10,7 @@ Kinek stops and looks back for a second. Our eyes meet. Overhead, a Righteous An
 
 The shockwave hits us and Kinek’s hair pulls fiercely from the blast.
 
-“Ha… hahaha,” we both start laughing with excitement and anxiety at the same time, “hahaha wow…”
+“Ha… hahaha,” we both start laughing with excitement and deepest worry at the same time, “hahaha wow…”
 
 “That’s so crazy,” I say wondrously.
 
