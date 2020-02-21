@@ -12,11 +12,13 @@ I fly from the east to the west!!
 
 I come from the east… the west I will attain!! The west is MINE!
 
-Fresh, fresh, fresh! I’m invigorated by this flow! I’m in it completely! Yes, I accept it. Swimming, swimmingly in me, let it happen in me. Something much bigger is in me and it’s just… just…
+Fresh, fresh, fresh! I’m invigorated by this flow! I’m in it completely! Yes, I accept it. Swimming, swimmingly in me, let it happen in me. Something much bigger is in me and it’s just...
 
-RUSHING TO COME OUT!!!
+...waiting... urging... wanting... totally... just...
 
-“YESSSSSSSSSSSSS!!!!!” I yell into the sky. Barrel rolls, tight fists, smile wide and, “YESSSSS!!!!”
+_RUSHING TO COME OUT!!!_
+
+“YESSSSSSSSSSSSS!!!!!” I yell into the sky. Barrel rolls, tight fists, smile wide and, “YEEESSSSS!!!! YES YES!!!”
 
 My spirit sprints wildly between the stars and the sky. The clouds are my stepping stones. I am young and free!
 
@@ -53,7 +55,7 @@ I am unstoppable! Nothing can bring me down!
 
 “LET’S DO THISS!!!”
 
-Unbounded. I’m totally loved! 100mph, 200mph, 300, 10 miles high, 50, why not 100? I am unbounded.
+Unbounded. I am totally loved! 100mph, 200mph, 300, 10 miles high, 50, why not 100? I am unbounded.
 
 I breathe in again.
 
