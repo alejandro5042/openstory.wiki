@@ -1,8 +1,12 @@
+Head up. Ears pop.
+
 I open my eyes…
 
-High, high, high… I am free! My head straight up! My ears pop.
+High, high, high… I am free!!
 
-The air, so fresh. The sun, so bright. The clouds, they soar past me. Who can stop me now??
+The air, so fresh. The sun, so bright. The clouds soar past me. Who can stop me now??
+
+This sky was made for ME!
 
 My arms are full, my legs are strong, my lungs are open, my mind is wide awake! I am awoken. My heart races. I feel my smile ranging from the east to the west…
 
