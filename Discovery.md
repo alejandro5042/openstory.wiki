@@ -1,24 +1,34 @@
 A helicopter flies across a vast sand dune desert. Within the copter are three soldiers of the Roleseian Royal Army: Ross, Rolin and Barik. Ross is staring out of the window.
  
+
 “Nervous?”
+
  
 “No,” Ross responds.
  
+
 “I can’t wait to get out there,” exclaims Rolin.
  
+
 “Focus, Rolin. It’s normal to be nervous, especially on your first mission,” interjects Barik.
  
+
 “I’m not nervous,” says Ross firmly.
  
+
 “We’ll be landing soon. Follow my lead and you’ll be fine,” states Barik.
  
+
 “Yes sir!” says Rolin enthusiastically.
  
+
 “That goes for you too, Ross.”
  
+
 “Yeah, I hear you.”
  
  
+
 --*--
  
  
