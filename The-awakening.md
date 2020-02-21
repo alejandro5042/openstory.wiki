@@ -41,7 +41,7 @@ Today I am way above it all!
 
 I am ascended!
 
-Up here everything is new. Everything is alive and dancing, everything sparkles and draws me in! The stars call out to me, the clouds cushion me, the sun and the moon—they call me their friends!
+Up here everything is new. Everything is alive and dancing, everything sparkles and draws me in! The stars call out to me; the clouds, they cushion me; the sun and the moon—they call me their friends!
 
 Look at these clouds, who designed them? Who painted them on the sky and gave them their volume?
 
