@@ -22,7 +22,7 @@ Fresh, fresh, fresh! I’m invigorated by this flow! I’m in it completely! Yes
 
 _RUSHING TO COME OUT!!!_
 
-“YESSSSSSSSSSSSS!!!!!” I yell into the sky. Barrel rolls, tight fists, smile wide and, “YEEESSSSS!!!! YES YES!!!”
+“YESSSSSSSSSSSSS!!!!!” I yell into the sky. Barrel rolls, tight fists, smile wide and, “YEEESSSSS!!!”
 
 My spirit sprints wildly between the stars and the sky. The clouds are my stepping stones. I am young and free!
 
