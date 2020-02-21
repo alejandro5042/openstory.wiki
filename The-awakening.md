@@ -37,7 +37,7 @@ It is impossible.
 
 Nooooo, ugh, nooo, aghhhh, not today, no…
 
-Today I am way above it all!
+Today, if just today, I am way above it all!
 
 I am ascended!
 
