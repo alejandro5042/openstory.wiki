@@ -1,6 +1,6 @@
 I open my eyes…
 
-High, high, high… I am free!
+High, high, high… I am free! My head straight up! My ears pop.
 
 The air, so fresh. The sun, so bright. The clouds, they soar past me. Who can stop me now??
 
