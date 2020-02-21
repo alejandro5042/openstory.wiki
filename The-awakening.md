@@ -59,7 +59,7 @@ Unbounded. I am totally loved! 100mph, 200mph, 300, 10 miles high, 50, why not 1
 
 I breathe in again.
 
-Calm, I calm, I breathe in, I urge myself to calm. Surrender…
+Calm, I calm, I breathe in, I steady myself to calm. Surrender…
 
 I surrender to this flow and allow myself to be carried. Back to my friends… no wait… my family. Now I understand. Now I’m sure, people must see and hear. Maybe it’s true: we CAN do something. There IS more!
 
